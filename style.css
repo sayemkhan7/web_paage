@@ -1,0 +1,91 @@
+body {
+    background: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.header {
+    width: 800px;
+    height: 50px;
+    background: #4a90ff;
+    margin: 20px auto 10px auto; 
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    border-radius: 6px;
+    color: white;
+}
+
+
+/* Logo */
+.logo {
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+/* Search box */
+.search-box {
+    background: white;
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 4px;
+    flex: 1;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    margin-left: 5px;
+}
+
+/* Close icon */
+.close {
+    margin-left: 15px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+
+.container{
+    display: flex;
+    width: 800px;
+    margin: 10px auto;
+    gap: 20px;
+     border-top: 1px solid #ddd;
+    padding-top: 15px;
+    background-color: rgb(212, 235, 235);
+}
+
+/* Left dashboard */
+.dash{
+    list-style: none;
+    padding: 0;
+    width: 200px;
+}
+
+.dash li{
+    padding: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 8px;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Right photo section */
+.photo{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo img{
+    width: 100%;
+    max-width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+}
